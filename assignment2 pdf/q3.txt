@@ -1,0 +1,4 @@
+q3
+
+ans---   the id() function returns the memory address.
+         yes , the value returned by id () are same for value, when the datatype is same

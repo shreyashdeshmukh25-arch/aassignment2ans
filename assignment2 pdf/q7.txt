@@ -1,0 +1,5 @@
+q7
+
+
+ans-------      the input function always returns a string because the it is by default setting in python and the input function is to read the                                            		strings entered into it .
+................to  convert string into other data type the process is used is called type conversion

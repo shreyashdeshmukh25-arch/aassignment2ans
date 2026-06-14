@@ -1,0 +1,4 @@
+q4
+
+ans----    the purpose  getsizeof() function is to find memory size of an object
+           the memory size is different for different data types because ... the memory allotment/allocationis different for different data type..
